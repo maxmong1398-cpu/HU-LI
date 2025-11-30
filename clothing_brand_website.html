@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HU:LI — Streetwear</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: #f2f2f2;
+    }
+    header {
+      background: #0b0b0b;
+      color: #f2f2f2;
+      padding: 25px;
+      text-align: center;
+      letter-spacing: 4px;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      background: #111;
+      padding: 12px 0;
+      border-top: 1px solid #222;
+      border-bottom: 1px solid #222;
+    }
+    nav a {
+      color: #f2f2f2;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 0.9rem;
+    }
+    .hero {
+      height: 70vh;
+      background: url('https://via.placeholder.com/1600x900/0b0b0b/ffffff?text=HU:LI+STREETWEAR') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      font-weight: bold;
+      letter-spacing: 6px;
+      text-shadow: 0 0 10px rgba(0,0,0,1);
+    }
+    .section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+      text-align: center;
+    }
+    h2 {
+      letter-spacing: 3px;
+      font-weight: bold;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 35px;
+      margin-top: 40px;
+    }
+    .product-card {
+      background: #111;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+    }
+    .product-card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+    footer {
+      background: #0b0b0b;
+      color: #777;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    HU:LI — STREET DIVISION
+  </header>
+
+  <nav>
+    <a href="#shop">SHOP</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+
+  <div class="hero">NEW DROP // 2025</div>
+
+  <section class="section" id="shop">
+    <h2>FEATURED PIECES</h2>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300/111/ffffff?text=HU:LI+WINDBREAKER" alt="Windbreaker" />
+        <h3>HU:LI WINDBREAKER</h3>
+        <p>$120.00</p>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300/111/ffffff?text=ESSENTIALS+TEE" alt="T-Shirt" />
+        <h3>ESSENTIALS TEE</h3>
+        <p>$45.00</p>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300/111/ffffff?text=CITY+HOODIE" alt="Hoodie" />
+        <h3>CITY MODE HOODIE</h3>
+        <p>$95.00</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>ABOUT HU:LI</h2>
+    <p>HU:LI is a modern streetwear label built around transformation, sharp design, and clean minimal lines — without relying on heavy mythology. Our pieces mix techwear influence with everyday city essentials.</p>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>CONTACT</h2>
+    <p>Email: support@huli-street.com</p>
+  </section>
+
+  <footer>
+    © 2025 HU:LI STREETWEAR — ALL RIGHTS RESERVED.
+  </footer>
+</body>
+</html>
